@@ -1,0 +1,87 @@
+/* CSS: A aparência do nosso jogo com mais cores! */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffe0b2; /* Laranja bem clarinho */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    -webkit-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+#game-container {
+    text-align: center;
+    background-color: #fff9c4; /* Amarelo bem clarinho */
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+h1 {
+    color: #d84315; /* Laranja mais escuro */
+}
+
+#game-board {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 6px;
+    width: 320px;
+    height: 320px;
+    margin: 20px auto;
+    border: 3px solid #f9a825; /* Amarelo mais vibrante */
+    background-color: #fdd835; /* Amarelo um pouco mais escuro */
+}
+
+.tile {
+    background-color: #aed581; /* Verde claro */
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    color: #33691e; /* Verde escuro */
+}
+
+#controls {
+    margin-top: 25px;
+}
+
+button {
+    width: 90px;
+    height: 55px;
+    margin: 7px;
+    font-size: 17px;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    background-color: #64b5f6; /* Azul claro */
+    color: #1976d2; /* Azul mais escuro */
+    cursor: pointer;
+    transition: background-color 0.3s;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+button:hover {
+    background-color: #42a5f5;
+}
+
+#message {
+    margin-top: 20px;
+    font-size: 1.3em;
+    color: #e91e63; /* Rosa */
+    font-weight: bold;
+    height: 30px;
+}
+
+/* ... (existing CSS code) ... */
+
+.tile.obstacle {
+    background-color: #795548; /* Cor de marrom para o obstáculo */
+    color: #fff; /* Texto branco no obstáculo (se houver) */
+    font-weight: bold;
+    /* Adicione um emoji ou ícone se quiser */
+    /* content: '🪨'; // Isso não funciona diretamente com background-color, precisaria de um pseudo-elemento */
+}
